@@ -1,6 +1,7 @@
 # g_currentMission
 
 ## Tables
+* controlledVehicle
 * moneyChanges
 * growthSystem
 * loadingConnection
